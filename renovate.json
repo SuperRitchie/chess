@@ -3,10 +3,12 @@
   "extends": [
     "config:base"
   ],
-  "ignoreTests": true,
+  "ignoreTests": false,
+  "platformAutomerge": false,
   "ignoreDeps": [
     "python",
     "tensorflow",
+    "tensorflow-cpu",
     "tensorflowjs",
     "numpy"
   ],
