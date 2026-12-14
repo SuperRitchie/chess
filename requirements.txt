@@ -4,7 +4,8 @@ requests==2.34.2
 
 # ML stack
 # CPU-only TensorFlow avoids CUDA plugin noise on GitHub's Ubuntu runners.
-tensorflow-cpu==2.22.0
+tensorflow-cpu==2.21.0
 
-# Numpy compatible with TF 2.19 on Py3.11
+# Keep this tested ABI pair together; TF 2.22 wheels crashed with NumPy 1.26.
+# Validate a NumPy 2 migration and checkpoint/export parity before upgrading.
 numpy==1.26.4
